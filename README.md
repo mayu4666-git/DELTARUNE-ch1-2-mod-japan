@@ -1,7 +1,7 @@
 # DELTARUNE-ch1-2-mod-japan
 DELTARUNE ch1&amp;2用のmodです。<br>
 このmodを適用するにはそのチャプターの.winファイルをデルタルーンのチャプターのファイルに入れてください。<br>
-元のdeta.winのファイルを消去して、modの.winファイルの名前を「data.win」に変えてください<br>
+元のdata.winのファイルを消去して、modの.winファイルの名前を「data.win」に変えてください<br>
 これでmodの適用ができます<br><br>
 一応、中に操作方法は載っていますが、ここで説明します<br>
 <h1>デバッグモード切り替え</h1>
